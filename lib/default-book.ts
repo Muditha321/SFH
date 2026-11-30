@@ -3,7 +3,7 @@ import type { BookMetadata, ZoomOption } from "@/types/book";
 export const SAMPLE_PDF_PATH = "/Update.pdf";
 
 export const DEFAULT_BOOK: BookMetadata = {
-  title: "Play Without Borders: The Sports For Humanity Anthology",
+  title: "Play Without Borders: The Sports For Humanity",
   subtitle:
     "Field stories, inclusive coaching playbooks, and reflections on building community dignity through sport.",
   author: "Sports For Humanity Editorial Collective",
