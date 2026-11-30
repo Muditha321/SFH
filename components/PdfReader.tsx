@@ -227,12 +227,12 @@ export function PdfReader({
               {isExpanded ? (
                 <>
                   <MinimizeIcon className="h-3.5 w-3.5" />
-                  <span>Standard View</span>
+                  <span>Compact Height</span>
                 </>
               ) : (
                 <>
                   <MaximizeIcon className="h-3.5 w-3.5" />
-                  <span>Wide Reader</span>
+                  <span>Expand Height</span>
                 </>
               )}
             </button>
